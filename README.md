@@ -64,5 +64,160 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-userintuition-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://userintuition.ai/
+User Intuition provides an AI‑moderated interview platform that enables agencies, consulting firms and research teams to conduct qualitative research at survey scale. Customers can use their own participants or recruit from a 4M+ vetted panel, receive voice, video or chat interviews in 80+ languages, and access recordings, transcripts and evidence‑linked findings. The service charges only for interviews that pass quality checks.
+
+**Areas:** Qualitative Research · AI Moderation · Customer Insights · Research Platforms · Panel Recruitment
+
+## userintuition-ai on APIs.io
+
+Everything profiled for userintuition-ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/userintuition-ai/](https://apis.io/providers/userintuition-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [userintuition-ai Public Account API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-account-api/) — The public-account API from userintuition-ai, for public-account.
+- [userintuition-ai Public Exports API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-exports-api/) — The public-exports API from userintuition-ai, for public-exports.
+- [userintuition-ai Public External Panels API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-external-panels-api/) — The public-external-panels API from userintuition-ai, for public-external-panels.
+- [userintuition-ai Public Feasibility API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-feasibility-api/) — The public-feasibility API from userintuition-ai, for public-feasibility.
+- [userintuition-ai Public Intelligence Hub API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-intelligence-hub-api/) — The public-intelligence-hub API from userintuition-ai, for public-intelligence-hub.
+- [userintuition-ai Public Interviews API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-interviews-api/) — The public-interviews API from userintuition-ai, for public-interviews.
+- [userintuition-ai Public Observers API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-observers-api/) — The public-observers API from userintuition-ai, for public-observers.
+- [userintuition-ai Public Organizations API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-organizations-api/) — The public-organizations API from userintuition-ai, for public-organizations.
+- [userintuition-ai Public Panel Countries API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-panel-countries-api/) — The public-panel-countries API from userintuition-ai, for public-panel-countries.
+- [userintuition-ai Public Participants API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-participants-api/) — The public-participants API from userintuition-ai, for public-participants.
+- [userintuition-ai Public Reference API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-reference-api/) — The public-reference API from userintuition-ai, for public-reference.
+- [userintuition-ai Public Research Search API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-research-search-api/) — The public-research-search API from userintuition-ai, for public-research-search.
+- [userintuition-ai Public Studies API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-studies-api/) — The public-studies API from userintuition-ai, for public-studies.
+- [userintuition-ai Public Targeting API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-targeting-api/) — The public-targeting API from userintuition-ai, for public-targeting.
+- [userintuition-ai Public Usage API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-usage-api/) — The public-usage API from userintuition-ai, for public-usage.
+- [userintuition-ai Public Webhooks API](https://apis.io/apis/userintuition-ai/userintuition-ai-public-webhooks-api/) — The public-webhooks API from userintuition-ai, for public-webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Userintuition Ai Webhooks](https://apis.io/asyncapis/userintuition-ai/userintuition-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [userintuition-ai Agentic Access](https://apis.io/agentic-access/userintuition-ai/userintuition-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PublicInterview](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-interview/)
+- [PublicPanelResponse](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-panel-response/)
+- [PublicReport](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-report/)
+- [PublicStudy](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-study/)
+- [PublicStudyCreate](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-study-create/)
+- [PublicStudyUpdate](https://apis.io/schemas/userintuition-ai/userintuition-ai-public-study-update/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Userintuition Ai Context](https://apis.io/jsonld/userintuition-ai/userintuition-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [userintuition-ai API Rules](https://apis.io/rules/userintuition-ai/userintuition-ai-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [userintuition-ai Authentication](https://apis.io/security/userintuition-ai/userintuition-ai-authentication/)
+- [userintuition-ai Domain Security](https://apis.io/security/userintuition-ai/userintuition-ai-domain-security/)
+- [userintuition-ai Trust Center](https://apis.io/security/userintuition-ai/userintuition-ai-trust-center/)
+- [userintuition-ai Vulnerability Disclosure](https://apis.io/security/userintuition-ai/userintuition-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [userintuition-ai Plans Pricing](https://apis.io/plans/userintuition-ai/userintuition-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://userintuition.ai/)
+- [Documentation](https://docs.userintuition.ai/)
+- [Getting started](https://docs.userintuition.ai/api-reference/staging-quickstart)
+- [API reference](https://docs.userintuition.ai/api-reference/introduction)
+- [Pricing](https://www.userintuition.ai/pricing)
+- [Changelog](https://www.userintuition.ai/changelog/)
+- [Security](https://www.userintuition.ai/security/)
+- [Compliance](https://www.userintuition.ai/security/)
+- [Terms of service](https://www.userintuition.ai/terms-and-conditions/)
+- [Privacy policy](https://www.userintuition.ai/privacy-policy/)
+- [GitHub](https://github.com/user-intuition)
+- [Status](https://status.userintuition.ai/)
+
+## API Evangelist rating
+
+**Kin Score 72.2** — exemplar · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 73.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 61.3 |
+
+**Agent readiness 72.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/userintuition-ai/](https://apis.io/providers/userintuition-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for userintuition-ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/userintuition-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
